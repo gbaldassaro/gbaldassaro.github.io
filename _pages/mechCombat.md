@@ -8,7 +8,7 @@ title: "Mech Combat Demo"
 
 This project is a third-person mech combat demo made in Unity, built around a fast movement system, a dynamic lock-on camera, and a data-driven ranged weapon system. It's inspired by *Armored Core VI: Fires of Rubicon*, with a heavier, more grounded feel with dashing and hovering that makes fights fast and vertical. My goal was to prototype a feel similar to *Armored Core VI*, with a state-based movement controller, a camera system supporting free aim and locked-on combat, and data-driven weapons.
 
-# <span style="color: #e60000;">Playable Build Coming Soon!</span>
+[//]: # <span style="color: #e60000;">Playable Build Coming Soon!</span>
 
 <p align="center">
   <video autoplay muted loop playsinline width="800">
